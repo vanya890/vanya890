@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-labelledby="title desc">
+  <title id="title">Developer terminal</title>
+  <desc id="desc">Animated terminal-style summary of development interests and working principles.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#111b2d"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2dd4bf"/><stop offset=".55" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="244" rx="16" fill="url(#panel)" stroke="#49617f" stroke-opacity=".55"/>
+  <path d="M1 48H1199" stroke="#49617f" stroke-opacity=".55"/>
+  <g transform="translate(25 24)"><circle cx="0" cy="0" r="6" fill="#ff6b6b"/><circle cx="22" cy="0" r="6" fill="#f6c453"/><circle cx="44" cy="0" r="6" fill="#34d399"/></g>
+  <text x="600" y="29" text-anchor="middle" fill="#8298b8" font-family="ui-monospace, Consolas, monospace" font-size="13">cody@workspace: ~/profile</text>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17">
+    <text x="42" y="88" fill="#2dd4bf">$</text><text x="65" y="88" fill="#e6edf3">whoami</text><text x="178" y="88" fill="#9fb2ca">  Иван Кузык · Software / AI / Robotics</text>
+    <text x="42" y="126" fill="#2dd4bf">$</text><text x="65" y="126" fill="#e6edf3">focus --list</text><text x="205" y="126" fill="#9fb2ca">  Rust · C++ · Python · TypeScript · Cyber-Physical Systems</text>
+    <text x="42" y="164" fill="#2dd4bf">$</text><text x="65" y="164" fill="#e6edf3">principles</text><text x="178" y="164" fill="#9fb2ca">  measurable results · reliable systems · clean architecture</text>
+    <text x="42" y="202" fill="#2dd4bf">$</text><text x="65" y="202" fill="#e6edf3">build --next</text><rect x="207" y="187" width="10" height="20" rx="1" fill="url(#line)"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+    <text x="232" y="202" fill="#7f93b2">always iterating</text>
+  </g>
+  <path d="M960 245V237H1170V245" fill="none" stroke="url(#line)" stroke-width="2" opacity=".8"/>
+</svg>

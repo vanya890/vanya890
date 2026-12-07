@@ -2,37 +2,49 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=850&height=55&lines=AI+%26+Software+Developer;Robotics+%7C+Cyber-Physical+Systems;Building+tools%2C+simulations+%26+AI+apps" alt="Animated introduction" />
+<img src="./profile/hero.svg" width="100%" alt="Engineering banner: AI, robotics, software and simulation" />
 
 # Иван Кузык
 
 ### Разработчик ПО · AI-интеграции · киберфизические системы
 
-Создаю приложения, AI-инструменты, системы автоматизации и интерактивные симуляторы.
+Создаю программные системы, AI-инструменты, автоматизацию и интерактивные симуляторы.
 
 [![GitHub](https://img.shields.io/badge/GitHub-vanya890-181717?style=for-the-badge&logo=github)](https://github.com/vanya890)
-[![Portfolio](https://img.shields.io/badge/Портфолио-Открыть-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vanya890.github.io/Resume/)
-[![Resume](https://img.shields.io/badge/Резюме-PDF-7c3aed?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://vanya890.github.io/Resume/Resumes/Universal/Resume_Universal.pdf)
-[![Discord](https://img.shields.io/badge/Discord-Залететь_почиллить-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/JMTQt4zkXk)
+[![Portfolio](https://img.shields.io/badge/Портфолио-Открыть-0f9f95?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vanya890.github.io/Resume/)
+[![Resume](https://img.shields.io/badge/Резюме-PDF-7657d5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://vanya890.github.io/Resume/Resumes/Universal/Resume_Universal.pdf)
+
+[![Statistics workflow](https://github.com/vanya890/vanya890/actions/workflows/update-stats.yml/badge.svg?branch=main)](https://github.com/vanya890/vanya890/actions/workflows/update-stats.yml)
+[![Profile validation](https://github.com/vanya890/vanya890/actions/workflows/validate-profile.yml/badge.svg?branch=main)](https://github.com/vanya890/vanya890/actions/workflows/validate-profile.yml)
+[![Contribution animation](https://github.com/vanya890/vanya890/actions/workflows/snake.yml/badge.svg?branch=main)](https://github.com/vanya890/vanya890/actions/workflows/snake.yml)
 
 </div>
 
----
+<img src="./profile/terminal.svg" width="100%" alt="Animated developer terminal with focus areas and engineering principles" />
 
 ## 👨‍💻 Обо мне
 
-- Разрабатываю программное обеспечение и интеграции на базе AI/LLM.
+- Разрабатываю ПО и интеграции на базе AI/LLM.
 - Работаю с робототехникой, 3D-симуляцией и киберфизическими системами.
 - Интересуюсь системным ПО, автоматизацией, игровыми и интерактивными приложениями.
-- Предпочитаю инженерный подход: проверяемые решения, тесты, понятная архитектура и автоматизация рутины.
+- Ценю измеримые результаты, надёжность, понятную архитектуру и автоматизацию рутины.
 
 📍 Москва, Россия
 
-## 🧰 Технологии и направления
+## 🧭 Основные направления
 
-**Языки и разработка**
+| Направление | Что разрабатываю |
+|---|---|
+| 🤖 Робототехника | 3D-симуляторы, сенсоры, физические модели и киберфизические системы |
+| 🧠 AI / LLM | Интеграции с моделями, AI-приложения, память и агентные инструменты |
+| ⚙️ Инженерное ПО | API, автоматизация, CLI и инструменты разработчика |
+| 🖥️ Приложения | Desktop-, web- и игровые приложения |
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+## 🧰 Технологии
+
+**Языки**
+
+![Rust](https://img.shields.io/badge/Rust-181818?style=flat-square&logo=rust&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -50,37 +62,35 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-**Основные направления**
-
-- 🤖 Робототехника, симуляция и киберфизические системы
-- 🧠 LLM-интеграции, AI-приложения и локальная память
-- ⚙️ Автоматизация, API и инженерные инструменты
-- 🖥️ Desktop-, web- и игровые приложения
-
 ## 📊 GitHub в цифрах
 
 <div align="center">
 
-<img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
-<img height="165" src="./profile/top-langs.svg" alt="Most used languages" />
+<img src="./profile/stats.svg" height="190" alt="GitHub statistics: commits, pull requests, issues and rank" />
+<img src="./profile/top-langs.svg" height="190" alt="Most used programming languages" />
+
+<br />
 
 <img src="https://streak-stats.demolab.com?user=vanya890&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
+
+<sub>Карточки статистики генерируются GitHub Actions и хранятся в репозитории. Данные обновляются по расписанию, поэтому это снимок, а не live-счётчик.</sub>
+
 ## 🚀 Избранные проекты
 
-| Проект | Описание |
-|---|---|
-| [EduRoboSim](https://github.com/vanya890/SimWeb) | Образовательный 3D-симулятор робототехники на Tauri, Rust, React и Three.js. Собственный язык EduScript, виртуальная машина, физика столкновений и сенсоры. |
-| [AI-GPT-Game](https://github.com/vanya890/AI-GPT-Game) | Платформа интерактивного roleplay с AI-персонажами, локальной памятью, lorebook и OpenAI-совместимыми API. |
-| [Stroy-Materiali-24 HUB2](https://github.com/vanya890/Stroy-Materiali-24-HUB2) | AI-платформа автоматизации контента и товарных данных с интеграциями Gemini и OpenAI-compatible API. |
-| [MaiCord](https://github.com/vanya890/MaiCord) | Мой fork нативного Discord-клиента: работа над аудиоподсистемой, устойчивостью загрузки медиа и CI. |
-| [CodyModTranslator](https://github.com/vanya890/CodyModTranslator) | CLI-инструмент пакетного перевода игровых ресурсов с локальными моделями, кэшем и словарями. |
-| [Stroy-Materiali-24 Recommendations](https://github.com/vanya890/Stroy-Materiali-24_Recomendations) | Мониторинг товарных карточек и аналитика объявлений с автоматическими отчётами и GitHub Actions. |
+| Проект | Направление | Описание |
+|---|---|---|
+| [EduRoboSim](https://github.com/vanya890/SimWeb) | 🤖 Robotics · Rust · Three.js | Образовательный 3D-симулятор робототехники с EduScript, виртуальной машиной, физикой столкновений и сенсорами. |
+| [AI-GPT-Game](https://github.com/vanya890/AI-GPT-Game) | 🧠 AI · LLM | Интерактивная roleplay-платформа с AI-персонажами, локальной памятью, lorebook и OpenAI-совместимыми API. |
+| [Stroy-Materiali-24 HUB2](https://github.com/vanya890/Stroy-Materiali-24-HUB2) | ⚙️ Automation · AI | Платформа автоматизации контента и товарных данных с интеграциями Gemini и OpenAI-compatible API. |
+| [MaiCord](https://github.com/vanya890/MaiCord) | 🖥️ Desktop · Client | Fork нативного Discord-клиента с работой над аудиоподсистемой, устойчивостью загрузки медиа и CI. |
+| [CodyModTranslator](https://github.com/vanya890/CodyModTranslator) | 🛠️ CLI · Localization | CLI для пакетного перевода игровых ресурсов с локальными моделями, кэшем и словарями. |
+| [Stroy-Materiali-24 Recommendations](https://github.com/vanya890/Stroy-Materiali-24_Recomendations) | 📈 Analytics · Automation | Мониторинг товарных карточек и аналитика объявлений с автоматическими отчётами и GitHub Actions. |
 
 Больше проектов и подробности: **[портфолио](https://vanya890.github.io/Resume/#projects)**.
 
-## 🐍 Граф активности оживает
+## 🐍 История контрибьюций
 
 <div align="center">
 
