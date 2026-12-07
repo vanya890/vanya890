@@ -39,7 +39,7 @@ jobs:
           from pathlib import Path
 
           readme = Path("README.md").read_text(encoding="utf-8")
-          references = re.findall(r'<img\\b[^>]*?src=["\\'](\\./[^"\\']+)["\\']', readme)
+          references = re.findall(r'src="(\\./[^"]+)"', readme)
           references += re.findall(r'!\\[[^]]*\\]\\((\\./[^)]+)\\)', readme)
           if not references:
               raise SystemExit("No local README image references found")
