@@ -61,13 +61,12 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vanya890&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanya890&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
+<img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
+<img height="165" src="./profile/top-langs.svg" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=vanya890&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
-
 ## 🚀 Избранные проекты
 
 | Проект | Описание |
