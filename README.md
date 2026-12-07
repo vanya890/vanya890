@@ -1,9 +1,91 @@
-# Hi, I'm Ivan Kuzyk
+<!-- PROFILE README · vanya890 -->
 
-**Техник-программист / Разработчик / Специалист широкого профиля**
+<div align="center">
 
-Moscow | vanya.kuzyk1@gmail.com | Telegram @CODY890 | github.com/vanya890
+# Иван Кузык
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-638cff?style=for-the-badge&logo=github)](https://vanya890.github.io/Resume/)
-[![Resume PDF](https://img.shields.io/badge/Resume-PDF-a855f7?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/vanya890/Resume/blob/main/Resumes/Universal/Resume_Universal.pdf)
-[![Projects](https://img.shields.io/badge/Projects-GitHub-22d3ee?style=for-the-badge&logo=github)](https://vanya890.github.io/Resume/#projects)
+### Разработчик ПО · AI-интеграции · киберфизические системы
+
+Создаю приложения, AI-инструменты, системы автоматизации и интерактивные симуляторы.
+
+[![GitHub](https://img.shields.io/badge/GitHub-vanya890-181717?style=for-the-badge&logo=github)](https://github.com/vanya890)
+[![Portfolio](https://img.shields.io/badge/Портфолио-Открыть-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vanya890.github.io/Resume/)
+[![Resume](https://img.shields.io/badge/Резюме-PDF-7c3aed?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://vanya890.github.io/Resume/Resumes/Universal/Resume_Universal.pdf)
+[![Discord](https://img.shields.io/badge/Discord-Залететь_почиллить-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/JMTQt4zkXk)
+
+</div>
+
+---
+
+## 👨‍💻 Обо мне
+
+- Разрабатываю программное обеспечение и интеграции на базе AI/LLM.
+- Работаю с робототехникой, 3D-симуляцией и киберфизическими системами.
+- Интересуюсь системным ПО, автоматизацией, игровыми и интерактивными приложениями.
+- Предпочитаю инженерный подход: проверяемые решения, тесты, понятная архитектура и автоматизация рутины.
+
+📍 Москва, Россия  
+✉️ [vanya.kuzyk1@gmail.com](mailto:vanya.kuzyk1@gmail.com) · 💬 [Telegram](https://t.me/CODY890) · 🎮 [Discord — мой уголок для чилла](https://discord.gg/JMTQt4zkXk)
+
+## 🧰 Технологии и направления
+
+**Языки и разработка**
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
+**Фреймворки, платформы и инструменты**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Основные направления**
+
+- 🤖 Робототехника, симуляция и киберфизические системы
+- 🧠 LLM-интеграции, AI-приложения и локальная память
+- ⚙️ Автоматизация, API и инженерные инструменты
+- 🖥️ Desktop-, web- и игровые приложения
+
+## 🚀 Избранные проекты
+
+| Проект | Описание |
+|---|---|
+| [EduRoboSim](https://github.com/vanya890/SimWeb) | Образовательный 3D-симулятор робототехники на Tauri, Rust, React и Three.js. Собственный язык EduScript, виртуальная машина, физика столкновений и сенсоры. |
+| [AI-GPT-Game](https://github.com/vanya890/AI-GPT-Game) | Платформа интерактивного roleplay с AI-персонажами, локальной памятью, lorebook и OpenAI-совместимыми API. |
+| [Stroy-Materiali-24 HUB2](https://github.com/vanya890/Stroy-Materiali-24-HUB2) | AI-платформа автоматизации контента и товарных данных с интеграциями Gemini и OpenAI-compatible API. |
+| [MaiCord](https://github.com/vanya890/MaiCord) | Мой fork нативного Discord-клиента: работа над аудиоподсистемой, устойчивостью загрузки медиа и CI. |
+| [CodyModTranslator](https://github.com/vanya890/CodyModTranslator) | CLI-инструмент пакетного перевода игровых ресурсов с локальными моделями, кэшем и словарями. |
+| [Stroy-Materiali-24 Recommendations](https://github.com/vanya890/Stroy-Materiali-24_Recomendations) | Мониторинг товарных карточек и аналитика объявлений с автоматическими отчётами и GitHub Actions. |
+
+Больше проектов и подробности: **[портфолио](https://vanya890.github.io/Resume/#projects)**.
+
+## 🎓 Образование
+
+- **Московский политехнический университет** · Информатика и вычислительная техника, специализация «Киберфизические системы» (2022–2026).
+- **Образовательный комплекс «Юго-Запад»** · Информационные системы и программирование (2018–2022), диплом с отличием.
+
+## 📫 Контакты
+
+<div align="center">
+
+[![Telegram](https://img.shields.io/badge/Telegram-Написать-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/CODY890)
+[![Discord](https://img.shields.io/badge/Discord-Залететь_в_чат-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/JMTQt4zkXk)
+[![Email](https://img.shields.io/badge/Email-Связаться-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanya.kuzyk1@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+  <sub>Пишу код, собираю системы и иногда вспоминаю, что пора сделать перерыв ☕</sub>
+</div>
