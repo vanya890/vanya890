@@ -26,8 +26,7 @@
 - Интересуюсь системным ПО, автоматизацией, игровыми и интерактивными приложениями.
 - Предпочитаю инженерный подход: проверяемые решения, тесты, понятная архитектура и автоматизация рутины.
 
-📍 Москва, Россия  
-✉️ [vanya.kuzyk1@gmail.com](mailto:vanya.kuzyk1@gmail.com) · 💬 [Telegram](https://t.me/CODY890) · 🎮 [Discord — мой уголок для чилла](https://discord.gg/JMTQt4zkXk)
+📍 Москва, Россия
 
 ## 🧰 Технологии и направления
 
@@ -100,9 +99,24 @@
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-Написать-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/CODY890)
-[![Discord](https://img.shields.io/badge/Discord-Залететь_в_чат-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/JMTQt4zkXk)
-[![Email](https://img.shields.io/badge/Email-Связаться-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanya.kuzyk1@gmail.com)
+<p>
+  <a href="https://t.me/CODY890">
+    <img src="https://img.shields.io/badge/TELEGRAM-Написать_мне-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1479A8" alt="Написать в Telegram" />
+  </a>
+  &nbsp;
+  <a href="https://discord.gg/JMTQt4zkXk">
+    <img src="https://img.shields.io/badge/DISCORD-Присоединиться-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=404EAD" alt="Присоединиться к Discord" />
+  </a>
+</p>
+<p>
+  <a href="mailto:vanya.kuzyk1@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Написать_письмо-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=B52F25" alt="Написать на email" />
+  </a>
+  &nbsp;
+  <a href="https://vanya890.github.io/Resume/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Смотреть_работы-16A085?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=117A65" alt="Открыть портфолио" />
+  </a>
+</p>
 
 </div>
 
