@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=850&height=55&lines=AI+%26+Software+Developer;Robotics+%7C+Cyber-Physical+Systems;Building+tools%2C+simulations+%26+AI+apps" alt="Animated introduction" />
+
 # Иван Кузык
 
 ### Разработчик ПО · AI-интеграции · киберфизические системы
@@ -56,6 +58,17 @@
 - ⚙️ Автоматизация, API и инженерные инструменты
 - 🖥️ Desktop-, web- и игровые приложения
 
+## 📊 GitHub в цифрах
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vanya890&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanya890&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=vanya890&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
 ## 🚀 Избранные проекты
 
 | Проект | Описание |
@@ -68,6 +81,15 @@
 | [Stroy-Materiali-24 Recommendations](https://github.com/vanya890/Stroy-Materiali-24_Recomendations) | Мониторинг товарных карточек и аналитика объявлений с автоматическими отчётами и GitHub Actions. |
 
 Больше проектов и подробности: **[портфолио](https://vanya890.github.io/Resume/#projects)**.
+
+## 🐍 Граф активности оживает
+
+<div align="center">
+
+![Contribution snake](https://raw.githubusercontent.com/vanya890/vanya890/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+![Contribution snake](https://raw.githubusercontent.com/vanya890/vanya890/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+
+</div>
 
 ## 🎓 Образование
 
