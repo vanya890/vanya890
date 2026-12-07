@@ -18,7 +18,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: profile-validation-${{ github.ref }}
+  group: profile-validation-\${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -39,8 +39,8 @@ jobs:
           from pathlib import Path
 
           readme = Path("README.md").read_text(encoding="utf-8")
-          references = re.findall(r'src="(\\./[^"]+)"', readme)
-          references += re.findall(r'!\\[[^]]*\\]\\((\\./[^)]+)\\)', readme)
+          references = re.findall(r'src="(\./[^"]+)"', readme)
+          references += re.findall(r'!\[[^]]*\]\((\./[^)]+)\)', readme)
           if not references:
               raise SystemExit("No local README image references found")
 
@@ -60,6 +60,6 @@ jobs:
                       errors.append(f"Unexpected root element in {reference}: {root.tag}")
 
           if errors:
-              raise SystemExit("\\n".join(errors))
+              raise SystemExit("\n".join(errors))
           print(f"Validated {len(set(references))} local README image(s).")
           PY
