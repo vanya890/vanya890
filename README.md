@@ -83,6 +83,7 @@
 |---|---|---|
 | [EduRoboSim](https://github.com/vanya890/SimWeb) | 🤖 Robotics · Rust · Three.js | Образовательный 3D-симулятор робототехники с EduScript, виртуальной машиной, физикой столкновений и сенсорами. |
 | [AI-GPT-Game](https://github.com/vanya890/AI-GPT-Game) | 🧠 AI · LLM | Интерактивная roleplay-платформа с AI-персонажами, локальной памятью, lorebook и OpenAI-совместимыми API. |
+| [AIFriend](https://github.com/vanya890/AIFriend) | 🧠 AI · Telegram · Cloudflare | Telegram AI-ассистент с персонажем Layla, Groq-моделями, мультимодальной обработкой, памятью на D1 и событийной архитектурой Workers. |
 | [Stroy-Materiali-24 HUB2](https://github.com/vanya890/Stroy-Materiali-24-HUB2) | ⚙️ Automation · AI | Платформа автоматизации контента и товарных данных с интеграциями Gemini и OpenAI-compatible API. |
 | [MaiCord](https://github.com/vanya890/MaiCord) | 🖥️ Desktop · Client | Fork нативного Discord-клиента с работой над аудиоподсистемой, устойчивостью загрузки медиа и CI. |
 | [CodyModTranslator](https://github.com/vanya890/CodyModTranslator) | 🛠️ CLI · Localization | CLI для пакетного перевода игровых ресурсов с локальными моделями, кэшем и словарями. |
