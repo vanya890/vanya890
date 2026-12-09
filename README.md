@@ -11,6 +11,9 @@
 Создаю программные системы, AI-инструменты, автоматизацию и интерактивные симуляторы.
 
 [![GitHub](https://img.shields.io/badge/GitHub-vanya890-181717?style=for-the-badge&logo=github)](https://github.com/vanya890)
+[![Telegram](https://img.shields.io/badge/Telegram-Написать-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/CODY890)
+[![Discord](https://img.shields.io/badge/Discord-Присоединиться-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/JMTQt4zkXk)
+[![ЮMoney](https://img.shields.io/badge/♥_ЮMoney-Пожертвовать-8B5CF6?style=for-the-badge)](https://yoomoney.ru/quickpay/fundraise/button?billNumber=1M25G49S3SV.261209&)
 [![Portfolio](https://img.shields.io/badge/Портфолио-Открыть-0f9f95?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vanya890.github.io/Resume/)
 [![Resume](https://img.shields.io/badge/Резюме-PDF-7657d5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://vanya890.github.io/Resume/Resumes/Universal/Resume_Universal.pdf)
 
@@ -105,28 +108,13 @@
 - **Московский политехнический университет** · Информатика и вычислительная техника, специализация «Киберфизические системы» (2022–2026), диплом с отличием (красный диплом).
 - **Образовательный комплекс «Юго-Запад»** · Информационные системы и программирование (2018–2022), диплом с отличием (красный диплом).
 
-## 📫 Контакты
+## 📧 Email
 
 <div align="center">
 
-<p>
-  <a href="https://t.me/CODY890">
-    <img src="https://img.shields.io/badge/TELEGRAM-Написать_мне-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1479A8" alt="Написать в Telegram" />
-  </a>
-  &nbsp;
-  <a href="https://discord.gg/JMTQt4zkXk">
-    <img src="https://img.shields.io/badge/DISCORD-Присоединиться-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=404EAD" alt="Присоединиться к Discord" />
-  </a>
-</p>
-<p>
-  <a href="mailto:vanya.kuzyk1@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-Написать_письмо-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=B52F25" alt="Написать на email" />
-  </a>
-  &nbsp;
-  <a href="https://vanya890.github.io/Resume/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Смотреть_работы-16A085?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=117A65" alt="Открыть портфолио" />
-  </a>
-</p>
+<a href="mailto:vanya.kuzyk1@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-Написать_письмо-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=B52F25" alt="Написать на email" />
+</a>
 
 </div>
 
