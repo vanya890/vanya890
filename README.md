@@ -9,8 +9,6 @@
   <a href="README.zh-CN.md"><img src="https://img.shields.io/badge/🇨🇳_中文-DE2910?style=for-the-badge" alt="中文" /></a>
 </p>
 
-[🇷🇺 Русский](README.md) · [🇬🇧 English](README.en.md) · [🇪🇸 Español](README.es.md) · [🇨🇳 中文](README.zh-CN.md)
-
 
 <img src="./profile/hero.svg" width="100%" alt="Engineering banner: AI, robotics, software and simulation" />
 
