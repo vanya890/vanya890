@@ -17,6 +17,22 @@
 [![Portfolio](https://img.shields.io/badge/Портфолио-Открыть-0f9f95?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vanya890.github.io/Resume/)
 [![Resume](https://img.shields.io/badge/Резюме-PDF-7657d5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://vanya890.github.io/Resume/Resumes/Universal/Resume_Universal.pdf)
 
+</div>
+
+<div align="center">
+
+### ☕ Угости кодера кофе
+
+Если мои проекты оказались полезными — можешь подарить мне виртуальный кофе. Он превратится в новые идеи, эксперименты и борьбу с багами. Последнее, как обычно, без гарантий. 😄
+
+<a href="https://yoomoney.ru/quickpay/fundraise/button?billNumber=1M25G49S3SV.261209&">
+  <img src="https://img.shields.io/badge/☕_Угостить_кофе-Поддержать_проекты-FFB347?style=for-the-badge&logo=buymeacoffee&logoColor=ffffff&labelColor=8B5CF6" alt="Угостить кодера кофе через ЮMoney" />
+</a>
+
+</div>
+
+<div align="center">
+
 [![Statistics workflow](https://github.com/vanya890/vanya890/actions/workflows/update-stats.yml/badge.svg?branch=main)](https://github.com/vanya890/vanya890/actions/workflows/update-stats.yml)
 [![Profile validation](https://github.com/vanya890/vanya890/actions/workflows/validate-profile.yml/badge.svg?branch=main)](https://github.com/vanya890/vanya890/actions/workflows/validate-profile.yml)
 [![Contribution animation](https://github.com/vanya890/vanya890/actions/workflows/snake.yml/badge.svg?branch=main)](https://github.com/vanya890/vanya890/actions/workflows/snake.yml)
