@@ -7,6 +7,7 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/🇬🇧_ENGLISH-1D4ED8?style=for-the-badge" alt="English" /></a>
   <a href="README.es.md"><img src="https://img.shields.io/badge/🇪🇸_ESPAÑOL-D97706?style=for-the-badge" alt="Español" /></a>
   <a href="README.zh-CN.md"><img src="https://img.shields.io/badge/🇨🇳_中文-DE2910?style=for-the-badge" alt="中文" /></a>
+  <a href="README.uk.md"><img src="https://img.shields.io/badge/🇺🇦_УКРАЇНСЬКА-2E8B57?style=for-the-badge" alt="Українська" /></a>
 </p>
 
 
