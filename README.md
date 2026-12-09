@@ -2,6 +2,9 @@
 
 <div align="center">
 
+[🇷🇺 Русский](README.md) · [🇬🇧 English](README.en.md) · [🇪🇸 Español](README.es.md) · [🇨🇳 中文](README.zh-CN.md)
+
+
 <img src="./profile/hero.svg" width="100%" alt="Engineering banner: AI, robotics, software and simulation" />
 
 # Иван Кузык
