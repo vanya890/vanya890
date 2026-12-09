@@ -2,6 +2,13 @@
 
 <div align="center">
 
+<p>
+  <a href="README.md"><img src="https://img.shields.io/badge/🇷🇺_РУССКИЙ-2563EB?style=for-the-badge" alt="Русский" /></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/🇬🇧_ENGLISH-1D4ED8?style=for-the-badge" alt="English" /></a>
+  <a href="README.es.md"><img src="https://img.shields.io/badge/🇪🇸_ESPAÑOL-D97706?style=for-the-badge" alt="Español" /></a>
+  <a href="README.zh-CN.md"><img src="https://img.shields.io/badge/🇨🇳_中文-DE2910?style=for-the-badge" alt="中文" /></a>
+</p>
+
 [🇷🇺 Русский](README.md) · [🇬🇧 English](README.en.md) · [🇪🇸 Español](README.es.md) · [🇨🇳 中文](README.zh-CN.md)
 
 
